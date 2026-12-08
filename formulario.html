@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario información</title>
+    <style>
+        body {
+            background-color: antiquewhite;
+        }
+
+        h1 {
+            font-size: 25px;
+            font-family: Arial, Helvetica, sans-serif;
+            color: brown;
+        }
+
+        label {
+            font-family: Arial, sans-serif;
+            font-size: 18px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Formulario de información</h1>
+    <form action="formulario.php" method="post">
+        <fieldset>
+            <legend>Sus Datos</legend>
+            <p>
+                <label for="nombre">Nombre y apellidos</label>
+                <input type="text" maxlength="50" name="nombre" id="nombre">
+            </p>
+            <p>
+                <label for="cont">Contraseña</label>
+                <input type="password" maxlength="8" name="cont" id="cont">
+            </p>
+            <p>
+                <label for="user">Usuario</label>
+                <input type="text" id="user" name="user" value="anónimo" disabled>
+            </p>
+            <p>Nivel:</p>
+            <p>
+                <input type="radio" name="nivel" id="pro" value="profesional">
+                <label for="pro">Profesional</label>
+            </p>
+            <p>
+                <input type="radio" name="nivel" id="avanz" checked value="avanzado">
+                <label for="avanz">Avanzado</label>
+            </p>
+            <p>
+                <input type="radio" name="nivel" id="princ" value="principiante">
+                <label for="princ">Principiante</label>
+            </p>
+        </fieldset>
+        <p>
+            <label for="nac">Nacionalidad:</label>
+            <select name="nac" id="nac">
+                <option value="esp">España</option>
+                <option value="eng">Inglaterra</option>
+                <option value="ger">Alemania</option>
+                <option value="hol">Holanda</option>
+            </select>
+        </p>
+        <p>
+            <label for="desc">Descripción</label>
+            <textarea name="desc" id="desc"></textarea>
+        </p>
+        <p>
+            <input type="checkbox" name="info" id="info" checked>
+            <label for="info">Deseo recibir información sobre novedades y ofertas</label>
+
+        </p>
+        <p>
+            <input type="checkbox" name="declaracion" id="declaracion">
+            <label for="declaracion">Declaro haber leído
+                y aceptar las condiciones generales del programa y la normativa sobre protección de datos</label>
+        </p>
+        <p>
+            <label for="foto">Adjuntar foto:</label>
+            <input type="file" name="foto" id="foto">
+        </p>
+        <p>
+            <input type="submit" value="Enviar">
+            <input type="reset" value="Borrar datos">
+        </p>
+    </form>
+</body>
+
+</html>
